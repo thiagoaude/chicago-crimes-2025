@@ -1,0 +1,17 @@
+# Data (too large for GitHub; see README for download)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/
+
+# Python / Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
