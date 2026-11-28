@@ -13,6 +13,10 @@ NUMERICAS = ["X Coordinate", "Y Coordinate", "Latitude", "Longitude"]
 CATEGORICAS = ["Block", "Primary Type", "Description", "Location Description", "Arrest",
                "Domestic", "Beat", "District", "Ward", "Community Area", "FBI Code", "Location"]
 
+# Columnas descartadas en la sección 4.1 (04_preprocesamiento.ipynb)
+COLUMNAS_DESCARTADAS = ["Year", "ID", "Case Number", "Location", "X Coordinate", "Y Coordinate",
+                        "Updated On", "IUCR", "Description", "FBI Code"]
+
 
 def cargar_datos():
     """Lee el CSV y aplica los tipos definidos en la sección 1."""
